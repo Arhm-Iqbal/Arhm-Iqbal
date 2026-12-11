@@ -8,7 +8,7 @@
 
 <img src="assets/section_about.svg" width="100%" alt="About me" />
 
-Hi, I'm Arhm, an Honours Neuroscience student at the University of Alberta. I like building things with code.
+Hi, I'm Arhm, a student at the University of Alberta. I like building things with code.
 
 <img src="assets/section_languages.svg" width="100%" alt="Languages" />
 
